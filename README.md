@@ -1,0 +1,2 @@
+# Escropt.lua
+Escriptroblox
